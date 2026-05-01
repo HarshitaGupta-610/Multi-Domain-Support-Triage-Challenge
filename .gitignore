@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# Environment
+.venv/
+venv/
+ENV/
+
+# Data and output
+output/
+*.csv
+!support_tickets/sample_support_tickets.csv
+!support_tickets/support_tickets.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
